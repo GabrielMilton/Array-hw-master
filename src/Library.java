@@ -8,7 +8,7 @@ public class Library {
     }
 
     public Library(){
-        int Randomrating;
+        int Randomrating;//hello
         Randomrating = (int)(Math.random()*10+1);
         System.out.println("Welcome to "+ owner + "'s library!!!!!");
 
